@@ -1,0 +1,7 @@
+D:\Tugas Amikom\Semester 2\Pemograman\Class&ObjectMahasiswa6581\obj\Debug\Class&ObjectMahasiswa6581.csproj.AssemblyReference.cache
+D:\Tugas Amikom\Semester 2\Pemograman\Class&ObjectMahasiswa6581\obj\Debug\Class&ObjectMahasiswa6581.csproj.CoreCompileInputs.cache
+D:\Tugas Amikom\Semester 2\Pemograman\Class&ObjectMahasiswa6581\bin\Debug\Class&ObjectMahasiswa6581.exe.config
+D:\Tugas Amikom\Semester 2\Pemograman\Class&ObjectMahasiswa6581\bin\Debug\Class&ObjectMahasiswa6581.exe
+D:\Tugas Amikom\Semester 2\Pemograman\Class&ObjectMahasiswa6581\bin\Debug\Class&ObjectMahasiswa6581.pdb
+D:\Tugas Amikom\Semester 2\Pemograman\Class&ObjectMahasiswa6581\obj\Debug\Class&ObjectMahasiswa6581.exe
+D:\Tugas Amikom\Semester 2\Pemograman\Class&ObjectMahasiswa6581\obj\Debug\Class&ObjectMahasiswa6581.pdb
